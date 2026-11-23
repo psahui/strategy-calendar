@@ -1,3446 +1,8 @@
 {
- "generated_at": "2026-11-16T05:00:42+00:00",
- "pending_details": 4267,
+ "generated_at": "2026-11-23T05:44:47+00:00",
+ "pending_details": 4255,
  "search_failures": [],
  "items": [
-  {
-   "appid": 5451260,
-   "name": "Code Market",
-   "developers": [
-    "igoroja"
-   ],
-   "publishers": [
-    "igoroja"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 15, 2026",
-   "sort_key": 20261115,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5451260/"
-  },
-  {
-   "appid": 5021760,
-   "name": "Deck Breaker - A Roguelike Deckbuilder",
-   "developers": [
-    "House of Tactics LLC"
-   ],
-   "publishers": [
-    "House of Tactics LLC"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 15, 2026",
-   "sort_key": 20261115,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5021760/"
-  },
-  {
-   "appid": 4310360,
-   "name": "A Baker's Dungeon",
-   "developers": [
-    "Chibi.Games"
-   ],
-   "publishers": [
-    "Chibi.Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4310360/"
-  },
-  {
-   "appid": 5287810,
-   "name": "Advancing Legion",
-   "developers": [
-    "1029studio"
-   ],
-   "publishers": [
-    "1029studio"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5287810/"
-  },
-  {
-   "appid": 5334410,
-   "name": "Adverse Reaction",
-   "developers": [
-    "Going Rogue Games"
-   ],
-   "publishers": [
-    "Going Rogue Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5334410/"
-  },
-  {
-   "appid": 5453150,
-   "name": "ALIEN 50",
-   "developers": [
-    "JxGames"
-   ],
-   "publishers": [
-    "JxGames"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5453150/"
-  },
-  {
-   "appid": 4579590,
-   "name": "apochess",
-   "developers": [
-    "AvoGames"
-   ],
-   "publishers": [
-    "AvoGames"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy",
-    "Board Game"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4579590/"
-  },
-  {
-   "appid": 5299660,
-   "name": "Arks of Twilight",
-   "developers": [
-    "Florent Chevalier"
-   ],
-   "publishers": [
-    "Fletch & Friends"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5299660/"
-  },
-  {
-   "appid": 5165580,
-   "name": "Automotive Tycoon",
-   "developers": [
-    "lekCurts Studio"
-   ],
-   "publishers": [
-    "lekCurts Studio"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5165580/"
-  },
-  {
-   "appid": 5465830,
-   "name": "Banner Age",
-   "developers": [
-    "Gustsoft"
-   ],
-   "publishers": [
-    "Gustsoft"
-   ],
-   "tags": [
-    "Strategy",
-    "Grand Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5465830/"
-  },
-  {
-   "appid": 5447340,
-   "name": "Big Deck, Big Fun",
-   "developers": [
-    "\u4fee\u54bb"
-   ],
-   "publishers": [
-    "\u4fee\u54bb"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5447340/"
-  },
-  {
-   "appid": 3447670,
-   "name": "Block King Demands Red Squares",
-   "developers": [
-    "Parrexion Games"
-   ],
-   "publishers": [
-    "Parrexion Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/3447670/"
-  },
-  {
-   "appid": 5264830,
-   "name": "Boardroom Wars: Fight for Kashistan",
-   "developers": [
-    "Ian Minderman"
-   ],
-   "publishers": [
-    "Voice Chameleons LLC"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5264830/"
-  },
-  {
-   "appid": 5012120,
-   "name": "Bow & Banner",
-   "developers": [
-    "Bin2Good"
-   ],
-   "publishers": [
-    "Bin2Good"
-   ],
-   "tags": [
-    "Strategy",
-    "Wargame"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5012120/"
-  },
-  {
-   "appid": 4402530,
-   "name": "Chrono Cards",
-   "developers": [
-    "Weird Mage"
-   ],
-   "publishers": [
-    "Weird Mage"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4402530/"
-  },
-  {
-   "appid": 4178790,
-   "name": "Clicky Islands",
-   "developers": [
-    "Karrot Games"
-   ],
-   "publishers": [
-    "Karrot Games",
-    "Pocketpair Publishing"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4178790/"
-  },
-  {
-   "appid": 4729710,
-   "name": "Cooking Adventure",
-   "developers": [
-    "BPMG Inc."
-   ],
-   "publishers": [
-    "BPMG Inc."
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4729710/"
-  },
-  {
-   "appid": 4978350,
-   "name": "Core Logistics",
-   "developers": [
-    "Amber Anchor Studio"
-   ],
-   "publishers": [
-    "Amber Anchor Studio"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4978350/"
-  },
-  {
-   "appid": 4748960,
-   "name": "Cube Fold",
-   "developers": [
-    "Giorgi Gogeishvili"
-   ],
-   "publishers": [
-    "Giorgi Gogeishvili"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4748960/"
-  },
-  {
-   "appid": 4957380,
-   "name": "Demockracy",
-   "developers": [
-    "SKLC Games"
-   ],
-   "publishers": [
-    "SKLC Games"
-   ],
-   "tags": [
-    "Strategy",
-    "Grand Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4957380/"
-  },
-  {
-   "appid": 4276810,
-   "name": "Dice Looter",
-   "developers": [
-    "3blackpixels"
-   ],
-   "publishers": [
-    "3blackpixels"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4276810/"
-  },
-  {
-   "appid": 5174790,
-   "name": "Don't Panic, Defend!",
-   "developers": [
-    "Ryan4237"
-   ],
-   "publishers": [
-    "Ryan4237"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5174790/"
-  },
-  {
-   "appid": 5141000,
-   "name": "Dreadgence",
-   "developers": [
-    "Limited Input LLC"
-   ],
-   "publishers": [
-    "Limited Input LLC"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5141000/"
-  },
-  {
-   "appid": 5506160,
-   "name": "Egg Harvest",
-   "developers": [
-    "EE GAMES"
-   ],
-   "publishers": [
-    "EE GAMES"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5506160/"
-  },
-  {
-   "appid": 5029550,
-   "name": "EmergenHex",
-   "developers": [
-    "Limited Input LLC"
-   ],
-   "publishers": [
-    "Limited Input LLC"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5029550/"
-  },
-  {
-   "appid": 5412260,
-   "name": "EverArcane",
-   "developers": [
-    "Faytz Games"
-   ],
-   "publishers": [
-    "Faytz Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5412260/"
-  },
-  {
-   "appid": 4787460,
-   "name": "Feed The Vessel",
-   "developers": [
-    "ashenDev"
-   ],
-   "publishers": [
-    "ashenDev"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4787460/"
-  },
-  {
-   "appid": 4937940,
-   "name": "Flip & Conquer",
-   "developers": [
-    "MMY Game Studio"
-   ],
-   "publishers": [
-    "MMY Game Studio"
-   ],
-   "tags": [
-    "Strategy",
-    "Wargame",
-    "Turn-Based Strategy",
-    "Board Game",
-    "Tabletop"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4937940/"
-  },
-  {
-   "appid": 4268590,
-   "name": "Func Key",
-   "developers": [
-    "One Bit Bean"
-   ],
-   "publishers": [
-    "One Bit Bean"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4268590/"
-  },
-  {
-   "appid": 5090830,
-   "name": "Game Dev Dynasty",
-   "developers": [
-    "Boot Phase Games"
-   ],
-   "publishers": [
-    "Boot Phase Games"
-   ],
-   "tags": [
-    "Strategy",
-    "Grand Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5090830/"
-  },
-  {
-   "appid": 4622190,
-   "name": "Hack 42: Typing Incremental",
-   "developers": [
-    "Ministry of Fun"
-   ],
-   "publishers": [
-    "Ministry of Fun"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4622190/"
-  },
-  {
-   "appid": 2483700,
-   "name": "HARMA",
-   "developers": [
-    "IndirectShine"
-   ],
-   "publishers": [
-    "Astrolabe Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/2483700/"
-  },
-  {
-   "appid": 4993610,
-   "name": "Imperionis",
-   "developers": [
-    "MrArcivorum"
-   ],
-   "publishers": [
-    "MrArcivorum"
-   ],
-   "tags": [
-    "Strategy",
-    "Wargame",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4993610/"
-  },
-  {
-   "appid": 5307160,
-   "name": "IWA Fighting Adventure",
-   "developers": [
-    "vito74m (A100N)"
-   ],
-   "publishers": [
-    "vito74m (A100N)"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5307160/"
-  },
-  {
-   "appid": 942780,
-   "name": "Jellystar Empires: When Space Bunnies Attack!!",
-   "developers": [
-    "Rat Wrath Studios"
-   ],
-   "publishers": [
-    "Rat Wrath Studios"
-   ],
-   "tags": [
-    "Strategy",
-    "4X"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/942780/"
-  },
-  {
-   "appid": 4214540,
-   "name": "KAFAK",
-   "developers": [
-    "GenaticStudio"
-   ],
-   "publishers": [
-    "GenaticStudio"
-   ],
-   "tags": [
-    "Strategy",
-    "Board Game"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4214540/"
-  },
-  {
-   "appid": 4832280,
-   "name": "Kern",
-   "developers": [
-    "Pollapee"
-   ],
-   "publishers": [
-    "Pollapee"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4832280/"
-  },
-  {
-   "appid": 5555440,
-   "name": "Kovan-G",
-   "developers": [
-    "ReDertsy Games"
-   ],
-   "publishers": [
-    "ReDertsy Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5555440/"
-  },
-  {
-   "appid": 5106420,
-   "name": "Leverage Real Estate Simulator",
-   "developers": [
-    "TBC"
-   ],
-   "publishers": [
-    "TBC"
-   ],
-   "tags": [
-    "Strategy",
-    "Tabletop"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5106420/"
-  },
-  {
-   "appid": 2349110,
-   "name": "Lunar Wardens",
-   "developers": [
-    "MrCheatCode"
-   ],
-   "publishers": [
-    "Creedon Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/2349110/"
-  },
-  {
-   "appid": 5135200,
-   "name": "Meow Defense War",
-   "developers": [
-    "Roc Games"
-   ],
-   "publishers": [
-    "Roc Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5135200/"
-  },
-  {
-   "appid": 5434480,
-   "name": "Micro Grid: Racing Team Manager",
-   "developers": [
-    "ZAF Theory"
-   ],
-   "publishers": [
-    "ZAF Theory"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5434480/"
-  },
-  {
-   "appid": 5369390,
-   "name": "MMO Guild Manager",
-   "developers": [
-    "iida-lab"
-   ],
-   "publishers": [
-    "iida-lab"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5369390/"
-  },
-  {
-   "appid": 2386300,
-   "name": "Moongrave",
-   "developers": [
-    "Mendez Guillaume",
-    "Silvestre Jonathan"
-   ],
-   "publishers": [
-    "CoLore studio"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/2386300/"
-  },
-  {
-   "appid": 5169530,
-   "name": "Muster & Magic",
-   "developers": [
-    "Wuxia dev"
-   ],
-   "publishers": [
-    "Wuxia dev"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5169530/"
-  },
-  {
-   "appid": 3634320,
-   "name": "NebulArena",
-   "developers": [
-    "TwoKats SNC"
-   ],
-   "publishers": [
-    "GrabTheGames",
-    "Gamersky Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/3634320/"
-  },
-  {
-   "appid": 4878900,
-   "name": "Net Worthless",
-   "developers": [
-    "nullary games"
-   ],
-   "publishers": [
-    "nullary games"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4878900/"
-  },
-  {
-   "appid": 4335680,
-   "name": "Neuville Survivors",
-   "developers": [
-    "GDMK Studio"
-   ],
-   "publishers": [
-    "GDMK Studio"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4335680/"
-  },
-  {
-   "appid": 4775430,
-   "name": "Night of the Idle Horde",
-   "developers": [
-    "myradann"
-   ],
-   "publishers": [
-    "Ten Image Publishing"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4775430/"
-  },
-  {
-   "appid": 3944520,
-   "name": "NodalBastion",
-   "developers": [
-    "BNStudio"
-   ],
-   "publishers": [
-    "BNStudio"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/3944520/"
-  },
-  {
-   "appid": 4996910,
-   "name": "Nullnest",
-   "developers": [
-    "Mgfa Studio"
-   ],
-   "publishers": [
-    "Molter Games",
-    "Gamersky Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4996910/"
-  },
-  {
-   "appid": 4984370,
-   "name": "Of Dice and Minions",
-   "developers": [
-    "Foorbytes"
-   ],
-   "publishers": [
-    "Foorbytes"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4984370/"
-  },
-  {
-   "appid": 5073610,
-   "name": "Pegs of Hell",
-   "developers": [
-    "WOMBEX Games"
-   ],
-   "publishers": [
-    "WOMBEX Games"
-   ],
-   "tags": [
-    "Strategy",
-    "Board Game"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5073610/"
-  },
-  {
-   "appid": 4918810,
-   "name": "Pinata Smash: Incremental Circus",
-   "developers": [
-    "Punk Func Games"
-   ],
-   "publishers": [
-    "Punk Func Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4918810/"
-  },
-  {
-   "appid": 4929330,
-   "name": "PRIEST",
-   "developers": [
-    "Nyevatar Games"
-   ],
-   "publishers": [
-    "Nyevatar Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4929330/"
-  },
-  {
-   "appid": 4941170,
-   "name": "Raise, Rise & Die",
-   "developers": [
-    "Grimvault games"
-   ],
-   "publishers": [
-    "Grimvault games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4941170/"
-  },
-  {
-   "appid": 3219980,
-   "name": "Reel Adventure: The Autobattler Journey",
-   "developers": [
-    "Sleepy Shrew Games LLC"
-   ],
-   "publishers": [
-    "Sleepy Shrew Games LLC"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/3219980/"
-  },
-  {
-   "appid": 5508260,
-   "name": "Reveal & Flip Chess",
-   "developers": [
-    "Game460"
-   ],
-   "publishers": [
-    "Game460"
-   ],
-   "tags": [
-    "Strategy",
-    "Board Game",
-    "Tabletop"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5508260/"
-  },
-  {
-   "appid": 3607230,
-   "name": "Ridiculous Space Battles",
-   "developers": [
-    "Positech Games"
-   ],
-   "publishers": [
-    "Positech Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/3607230/"
-  },
-  {
-   "appid": 4540520,
-   "name": "Riftweaver's Deck",
-   "developers": [
-    "DB Creative"
-   ],
-   "publishers": [
-    "DB Creative"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4540520/"
-  },
-  {
-   "appid": 5459220,
-   "name": "ROKUMENSHU",
-   "developers": [
-    "Bayfront Software"
-   ],
-   "publishers": [
-    "Bayfront Software"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5459220/"
-  },
-  {
-   "appid": 5454550,
-   "name": "Savebot: The Last Garden",
-   "developers": [
-    "Leslie Forgeur"
-   ],
-   "publishers": [
-    "Leslie Forgeur"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5454550/"
-  },
-  {
-   "appid": 3595710,
-   "name": "ScopeCreep",
-   "developers": [
-    "Foolbox Studio"
-   ],
-   "publishers": [
-    "Pretty Soon"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/3595710/"
-  },
-  {
-   "appid": 5207140,
-   "name": "Seoul, The Night",
-   "developers": [
-    "humblebee"
-   ],
-   "publishers": [
-    "humblebee"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5207140/"
-  },
-  {
-   "appid": 5546670,
-   "name": "StackProsper",
-   "developers": [
-    "Underdog Games Inc."
-   ],
-   "publishers": [
-    "Underdog Games Inc."
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5546670/"
-  },
-  {
-   "appid": 3305010,
-   "name": "Survivors Under Siege",
-   "developers": [
-    "Klukia"
-   ],
-   "publishers": [
-    "Klukia"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/3305010/"
-  },
-  {
-   "appid": 5474070,
-   "name": "SWARM GATE",
-   "developers": [
-    "ojw studio"
-   ],
-   "publishers": [
-    "ojw studio"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5474070/"
-  },
-  {
-   "appid": 2781120,
-   "name": "Temporal Distortion",
-   "developers": [
-    "\u00d3r\u00f3i Game Studios"
-   ],
-   "publishers": [
-    "\u00d3r\u00f3i Game Studios"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy",
-    "Board Game",
-    "Tabletop"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/2781120/"
-  },
-  {
-   "appid": 4468880,
-   "name": "The Chairman",
-   "developers": [
-    "Mateo Jaramillo"
-   ],
-   "publishers": [
-    "Mateo Jaramillo"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4468880/"
-  },
-  {
-   "appid": 4779990,
-   "name": "The Greedy Knight",
-   "developers": [
-    "MoonCrust Games"
-   ],
-   "publishers": [
-    "MoonCrust Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4779990/"
-  },
-  {
-   "appid": 5451790,
-   "name": "The Prometheus Saga",
-   "developers": [
-    "Pinus Corp"
-   ],
-   "publishers": [
-    "Pinus Corp"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5451790/"
-  },
-  {
-   "appid": 5398720,
-   "name": "The Scratcher",
-   "developers": [
-    "Terra Somnia Studio"
-   ],
-   "publishers": [
-    "Terra Somnia Studio"
-   ],
-   "tags": [
-    "Strategy",
-    "Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5398720/"
-  },
-  {
-   "appid": 4483900,
-   "name": "The Tower Must Fall",
-   "developers": [
-    "Tidepool Games"
-   ],
-   "publishers": [
-    "Caketown Interactive"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4483900/"
-  },
-  {
-   "appid": 4321920,
-   "name": "Topdeck Automat",
-   "developers": [
-    "Ludokultur"
-   ],
-   "publishers": [
-    "Ludokultur"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4321920/"
-  },
-  {
-   "appid": 5482350,
-   "name": "Touhou Chess",
-   "developers": [
-    "Grandmaster Cirno"
-   ],
-   "publishers": [
-    "Grandmaster Cirno"
-   ],
-   "tags": [
-    "Strategy",
-    "Board Game"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5482350/"
-  },
-  {
-   "appid": 5447190,
-   "name": "Tri Chapas",
-   "developers": [
-    "Masura Games"
-   ],
-   "publishers": [
-    "Masura Games"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy",
-    "Tabletop"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5447190/"
-  },
-  {
-   "appid": 2763570,
-   "name": "Ultra Auto Gotchimon",
-   "developers": [
-    "Justin Six"
-   ],
-   "publishers": [
-    "J6 Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/2763570/"
-  },
-  {
-   "appid": 5491990,
-   "name": "Umami",
-   "developers": [
-    "Glukharev Mikhail"
-   ],
-   "publishers": [
-    "Glukharev Mikhail"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5491990/"
-  },
-  {
-   "appid": 5128610,
-   "name": "Warharvest RTS",
-   "developers": [
-    "xCaveman Games"
-   ],
-   "publishers": [
-    "xCaveman Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5128610/"
-  },
-  {
-   "appid": 4640180,
-   "name": "Watermellionaire",
-   "developers": [
-    "Alcedonia"
-   ],
-   "publishers": [
-    "Alcedonia"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4640180/"
-  },
-  {
-   "appid": 5451700,
-   "name": "We Are Surrounded",
-   "developers": [
-    "Faytz Games"
-   ],
-   "publishers": [
-    "Faytz Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5451700/"
-  },
-  {
-   "appid": 4786650,
-   "name": "Who Gave Them Weapons",
-   "developers": [
-    "Fire Altar Entertainment"
-   ],
-   "publishers": [
-    "Fire Altar Entertainment"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4786650/"
-  },
-  {
-   "appid": 5408350,
-   "name": "Zaz Tower",
-   "developers": [
-    "STREAM ON"
-   ],
-   "publishers": [
-    "STREAM ON"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 16, 2026",
-   "sort_key": 20261116,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5408350/"
-  },
-  {
-   "appid": 4771830,
-   "name": "Angel Investor Simulator\u2122",
-   "developers": [
-    "Bigosaur"
-   ],
-   "publishers": [
-    "Gamersky Games",
-    "GAMIKE"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4771830/"
-  },
-  {
-   "appid": 5146380,
-   "name": "Attkand",
-   "developers": [
-    "Starhand Games"
-   ],
-   "publishers": [
-    "Starhand Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5146380/"
-  },
-  {
-   "appid": 5517840,
-   "name": "Breachwall: Network Defense",
-   "developers": [
-    "Antons Temerbekovs"
-   ],
-   "publishers": [
-    "Antons Temerbekovs"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5517840/"
-  },
-  {
-   "appid": 4953470,
-   "name": "CapyHaven",
-   "developers": [
-    "Sunpool Games"
-   ],
-   "publishers": [
-    "Sunpool Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4953470/"
-  },
-  {
-   "appid": 4731380,
-   "name": "Circuit Keep",
-   "developers": [
-    "Lambda 7 Tech LLC"
-   ],
-   "publishers": [
-    "Lambda 7 Tech LLC"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4731380/"
-  },
-  {
-   "appid": 5531490,
-   "name": "Clean vs. Dirty!",
-   "developers": [
-    "dvpixel"
-   ],
-   "publishers": [
-    "dvpixel"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5531490/"
-  },
-  {
-   "appid": 4521660,
-   "name": "CRUSHCHOP",
-   "developers": [
-    "PLAYER TRANSFORM"
-   ],
-   "publishers": [
-    "PLAYER TRANSFORM"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4521660/"
-  },
-  {
-   "appid": 2781660,
-   "name": "Dawn of Defense",
-   "developers": [
-    "6side Studio"
-   ],
-   "publishers": [
-    "6side Studio",
-    "Rekoup",
-    "Gamersky Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/2781660/"
-  },
-  {
-   "appid": 4071910,
-   "name": "Death & Deadlines",
-   "developers": [
-    "Deathtrap Games"
-   ],
-   "publishers": [
-    "Deathtrap Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4071910/"
-  },
-  {
-   "appid": 4589130,
-   "name": "Dravora",
-   "developers": [
-    "Aveline Games"
-   ],
-   "publishers": [
-    "Aveline Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4589130/"
-  },
-  {
-   "appid": 5120080,
-   "name": "Everhex",
-   "developers": [
-    "Klara Code"
-   ],
-   "publishers": [
-    "Klara Code"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5120080/"
-  },
-  {
-   "appid": 4707700,
-   "name": "Gold Mining Simulator - Definitive Edition",
-   "developers": [
-    "Code Horizon"
-   ],
-   "publishers": [
-    "Code Horizon",
-    "PlayWay S.A."
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4707700/"
-  },
-  {
-   "appid": 4826520,
-   "name": "Imperium Sine Fine: Eternal Emperor",
-   "developers": [
-    "Peter Norberg"
-   ],
-   "publishers": [
-    "Aeternum Studio"
-   ],
-   "tags": [
-    "Strategy",
-    "Wargame",
-    "Grand Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4826520/"
-  },
-  {
-   "appid": 5357700,
-   "name": "Jurassic Paradise: No Escape",
-   "developers": [
-    "UnionJam"
-   ],
-   "publishers": [
-    "UnionJam"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5357700/"
-  },
-  {
-   "appid": 4724840,
-   "name": "Legacy of Legend",
-   "developers": [
-    "nedaum"
-   ],
-   "publishers": [
-    "nedaum"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4724840/"
-  },
-  {
-   "appid": 4658530,
-   "name": "Linkominoes",
-   "developers": [
-    "Search Space Games"
-   ],
-   "publishers": [
-    "Search Space Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4658530/"
-  },
-  {
-   "appid": 5127720,
-   "name": "MUSTER",
-   "developers": [
-    "CapLock Games"
-   ],
-   "publishers": [
-    "CapLock Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5127720/"
-  },
-  {
-   "appid": 5491860,
-   "name": "Nations Beyond Earth",
-   "developers": [
-    "Venom Pandemic Studios LLC"
-   ],
-   "publishers": [
-    "Venom Pandemic Studios LLC"
-   ],
-   "tags": [
-    "Strategy",
-    "Wargame",
-    "Grand Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5491860/"
-  },
-  {
-   "appid": 5538670,
-   "name": "Scrap Cascade",
-   "developers": [
-    "Selman Demiray"
-   ],
-   "publishers": [
-    "Selman Demiray"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5538670/"
-  },
-  {
-   "appid": 4929510,
-   "name": "Shirt Happens!",
-   "developers": [
-    "Duigrind"
-   ],
-   "publishers": [
-    " Duigrind"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4929510/"
-  },
-  {
-   "appid": 4718660,
-   "name": "Slightly Used Sorcery",
-   "developers": [
-    "Vladi Koval"
-   ],
-   "publishers": [
-    "Vladi Koval"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4718660/"
-  },
-  {
-   "appid": 4626680,
-   "name": "STEEL GULLET",
-   "developers": [
-    "Oxideworks"
-   ],
-   "publishers": [
-    "Oxideworks"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4626680/"
-  },
-  {
-   "appid": 5194360,
-   "name": "Super Plants",
-   "developers": [
-    "Nedeey"
-   ],
-   "publishers": [
-    "Nedeey"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5194360/"
-  },
-  {
-   "appid": 4349140,
-   "name": "Traveloot",
-   "developers": [
-    "Fluffy Lotus"
-   ],
-   "publishers": [
-    "Fluffy Lotus"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4349140/"
-  },
-  {
-   "appid": 5292120,
-   "name": "Unhistorical Warfare",
-   "developers": [
-    "Unhistorical Warfare"
-   ],
-   "publishers": [
-    "Unhistorical Warfare"
-   ],
-   "tags": [
-    "Strategy",
-    "Wargame"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5292120/"
-  },
-  {
-   "appid": 3157420,
-   "name": "Wild Haven",
-   "developers": [
-    "IOGenisys LLC"
-   ],
-   "publishers": [
-    "IOGenisys LLC"
-   ],
-   "tags": [
-    "Strategy",
-    "4X"
-   ],
-   "date_string": "Nov 17, 2026",
-   "sort_key": 20261117,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/3157420/"
-  },
-  {
-   "appid": 5015590,
-   "name": "AI Lab Tycoon",
-   "developers": [
-    "BT Games"
-   ],
-   "publishers": [
-    "BT Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5015590/"
-  },
-  {
-   "appid": 5131070,
-   "name": "BEAR THE BURN: A Stock Market Deckbuilder",
-   "developers": [
-    "Siegward Games"
-   ],
-   "publishers": [
-    "Siegward Games"
-   ],
-   "tags": [
-    "Strategy",
-    "Grand Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5131070/"
-  },
-  {
-   "appid": 5172870,
-   "name": "Bomb Them Ores",
-   "developers": [
-    "Verex Games"
-   ],
-   "publishers": [
-    "Verex Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5172870/"
-  },
-  {
-   "appid": 5374140,
-   "name": "Bullet Factory",
-   "developers": [
-    "MagicalWind"
-   ],
-   "publishers": [
-    "MagicalWind"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5374140/"
-  },
-  {
-   "appid": 3810590,
-   "name": "Celestial Decks",
-   "developers": [
-    "Celestial TCG Inc."
-   ],
-   "publishers": [
-    "Celestial TCG Inc."
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/3810590/"
-  },
-  {
-   "appid": 5383550,
-   "name": "CLACKPOT: Marble Bounce Roguelike",
-   "developers": [
-    "gamjadeulkkae"
-   ],
-   "publishers": [
-    "gamjadeulkkae"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5383550/"
-  },
-  {
-   "appid": 5564870,
-   "name": "CREAMPIE GIRLS",
-   "developers": [
-    "SWEET LIPS Publishing"
-   ],
-   "publishers": [
-    "SWEET LIPS Publishing"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5564870/"
-  },
-  {
-   "appid": 4553620,
-   "name": "Dark Rail",
-   "developers": [
-    "Steam Veil Games"
-   ],
-   "publishers": [
-    "JanduSoft"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4553620/"
-  },
-  {
-   "appid": 5361610,
-   "name": "Expeditionary Sustainment Command",
-   "developers": [
-    "Visistudios"
-   ],
-   "publishers": [
-    "Visistudios"
-   ],
-   "tags": [
-    "Strategy",
-    "Wargame",
-    "Grand Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5361610/"
-  },
-  {
-   "appid": 2960760,
-   "name": "Greed Forest TD",
-   "developers": [
-    "Martin Grysb\u00e6k"
-   ],
-   "publishers": [
-    "Martin Grysb\u00e6k"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/2960760/"
-  },
-  {
-   "appid": 5258160,
-   "name": "Let Me Die",
-   "developers": [
-    "DevelopingHermit"
-   ],
-   "publishers": [
-    "DevelopingHermit"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5258160/"
-  },
-  {
-   "appid": 4294880,
-   "name": "LevelFighters",
-   "developers": [
-    "PixelChisel"
-   ],
-   "publishers": [
-    "PixelChisel"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4294880/"
-  },
-  {
-   "appid": 3832200,
-   "name": "Save the Forest",
-   "developers": [
-    "Jens Arvidsson"
-   ],
-   "publishers": [
-    "Jens Arvidsson"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/3832200/"
-  },
-  {
-   "appid": 5565660,
-   "name": "Shadow Grid",
-   "developers": [
-    "Paulo Vitor de Almeida"
-   ],
-   "publishers": [
-    "Paulo Vitor de Almeida"
-   ],
-   "tags": [
-    "Strategy",
-    "Wargame"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5565660/"
-  },
-  {
-   "appid": 4948940,
-   "name": "Swarmbreaker",
-   "developers": [
-    "Paracorn"
-   ],
-   "publishers": [
-    "Paracorn"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4948940/"
-  },
-  {
-   "appid": 5318240,
-   "name": "Trolley Together",
-   "developers": [
-    "MeMe Games"
-   ],
-   "publishers": [
-    "MeMe Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5318240/"
-  },
-  {
-   "appid": 5094400,
-   "name": "Warchaic",
-   "developers": [
-    "BIG-E"
-   ],
-   "publishers": [
-    "BIG-E"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 18, 2026",
-   "sort_key": 20261118,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5094400/"
-  },
-  {
-   "appid": 5562520,
-   "name": "7 Eclipsed Fates",
-   "developers": [
-    "Blue7ravis"
-   ],
-   "publishers": [
-    "Blue7ravis"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5562520/"
-  },
-  {
-   "appid": 3949060,
-   "name": "Astro Industry Wars",
-   "developers": [
-    "Abundant Pine Games"
-   ],
-   "publishers": [
-    "Abundant Pine Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/3949060/"
-  },
-  {
-   "appid": 5545400,
-   "name": "Auction House 2",
-   "developers": [
-    "Recoil Mojo"
-   ],
-   "publishers": [
-    "Mojo Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5545400/"
-  },
-  {
-   "appid": 5488360,
-   "name": "Auto Mutant Creatures",
-   "developers": [
-    "KIB Games"
-   ],
-   "publishers": [
-    "KIB Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5488360/"
-  },
-  {
-   "appid": 5382420,
-   "name": "Buy the Dip, Milady",
-   "developers": [
-    "Maid Factory"
-   ],
-   "publishers": [
-    "Maid Factory"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5382420/"
-  },
-  {
-   "appid": 5498870,
-   "name": "Cheat or Fold",
-   "developers": [
-    "Stepmeck Games"
-   ],
-   "publishers": [
-    "Stepmeck Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5498870/"
-  },
-  {
-   "appid": 4220070,
-   "name": "Comrade, Secrets Escape!",
-   "developers": [
-    "Chute Apps"
-   ],
-   "publishers": [
-    "Chute Apps"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4220070/"
-  },
-  {
-   "appid": 4732190,
-   "name": "Crowns & Tiles",
-   "developers": [
-    "Madeen Games OU"
-   ],
-   "publishers": [
-    "Madeen Games OU"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4732190/"
-  },
-  {
-   "appid": 5368980,
-   "name": "Dead Harvest",
-   "developers": [
-    "Rexignis"
-   ],
-   "publishers": [
-    "Rexignis"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5368980/"
-  },
-  {
-   "appid": 5440890,
-   "name": "Dead Man's Crown",
-   "developers": [
-    "PurrtexGames"
-   ],
-   "publishers": [
-    "PurrtexGames"
-   ],
-   "tags": [
-    "Strategy",
-    "Board Game",
-    "Tabletop"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5440890/"
-  },
-  {
-   "appid": 3008180,
-   "name": "Dice Showdown",
-   "developers": [
-    "D-Nanoknife"
-   ],
-   "publishers": [
-    "D-Nanoknife"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/3008180/"
-  },
-  {
-   "appid": 4756260,
-   "name": "Dungeon Cooking",
-   "developers": [
-    "Unkind Logic"
-   ],
-   "publishers": [
-    "Unkind Logic"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4756260/"
-  },
-  {
-   "appid": 3839890,
-   "name": "ELEMENTAIL",
-   "developers": [
-    "banjihagames"
-   ],
-   "publishers": [
-    "banjihagames"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy",
-    "Board Game",
-    "Tabletop"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/3839890/"
-  },
-  {
-   "appid": 5286110,
-   "name": "Empires of the Axis and Abyss",
-   "developers": [
-    "Synprax Labs"
-   ],
-   "publishers": [
-    "Synprax Labs"
-   ],
-   "tags": [
-    "Strategy",
-    "Grand Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5286110/"
-  },
-  {
-   "appid": 4461020,
-   "name": "Factory on a Train",
-   "developers": [
-    "bahrdev"
-   ],
-   "publishers": [
-    "bahrdev"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4461020/"
-  },
-  {
-   "appid": 3096460,
-   "name": "Flame, Forest & Flood",
-   "developers": [
-    "Fairy Mount Games"
-   ],
-   "publishers": [
-    "Fairy Mount Games"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy",
-    "Board Game"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/3096460/"
-  },
-  {
-   "appid": 5478690,
-   "name": "Fungarium",
-   "developers": [
-    "Mycel Lantern"
-   ],
-   "publishers": [
-    "Draeven Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5478690/"
-  },
-  {
-   "appid": 5196330,
-   "name": "IT THINKS! - Build Your Own GPU",
-   "developers": [
-    "Catchy"
-   ],
-   "publishers": [
-    "Catchy"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5196330/"
-  },
-  {
-   "appid": 5124730,
-   "name": "LifeStock",
-   "developers": [
-    "LifeStock Games"
-   ],
-   "publishers": [
-    "LifeStock Games"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy",
-    "Board Game"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5124730/"
-  },
-  {
-   "appid": 2192440,
-   "name": "Light the Void",
-   "developers": [
-    "RoninGameDev"
-   ],
-   "publishers": [
-    "Jumpmen Gaming LLC"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/2192440/"
-  },
-  {
-   "appid": 5418970,
-   "name": "Lucremachine",
-   "developers": [
-    "Hyperhedonic"
-   ],
-   "publishers": [
-    "Hyperhedonic"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5418970/"
-  },
-  {
-   "appid": 4621680,
-   "name": "Onward! Autobattles",
-   "developers": [
-    "Dream Parable"
-   ],
-   "publishers": [
-    "Dream Parable"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4621680/"
-  },
-  {
-   "appid": 5285500,
-   "name": "Peril and Plunder",
-   "developers": [
-    "Zero Sequels"
-   ],
-   "publishers": [
-    "Zero Sequels"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy",
-    "Tabletop"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5285500/"
-  },
-  {
-   "appid": 3843190,
-   "name": "PinUp Archery",
-   "developers": [
-    "Alex Slavski"
-   ],
-   "publishers": [
-    "Alex Slavski"
-   ],
-   "tags": [
-    "Strategy",
-    "Grand Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/3843190/"
-  },
-  {
-   "appid": 5129310,
-   "name": "Pocket TD",
-   "developers": [
-    "fakewaffle"
-   ],
-   "publishers": [
-    "fakewaffle"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5129310/"
-  },
-  {
-   "appid": 5153550,
-   "name": "Pokart",
-   "developers": [
-    "Dragonside Studios"
-   ],
-   "publishers": [
-    "Dragonside Studios"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5153550/"
-  },
-  {
-   "appid": 5516180,
-   "name": "Ringfall TD",
-   "developers": [
-    "Boost Cyber"
-   ],
-   "publishers": [
-    "Boost Cyber"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5516180/"
-  },
-  {
-   "appid": 5127260,
-   "name": "Salt of the Earth",
-   "developers": [
-    "Cattrall Games"
-   ],
-   "publishers": [
-    "Cattrall Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5127260/"
-  },
-  {
-   "appid": 3842950,
-   "name": "Shrike",
-   "developers": [
-    "Quirx Games"
-   ],
-   "publishers": [
-    "Quirx Games"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/3842950/"
-  },
-  {
-   "appid": 5360650,
-   "name": "Spellraid",
-   "developers": [
-    "Drozd Studios"
-   ],
-   "publishers": [
-    "Drozd Studios"
-   ],
-   "tags": [
-    "Strategy",
-    "Wargame",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5360650/"
-  },
-  {
-   "appid": 4228600,
-   "name": "Spinful",
-   "developers": [
-    "Old Deer Games"
-   ],
-   "publishers": [
-    "12 Ropes"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4228600/"
-  },
-  {
-   "appid": 5085520,
-   "name": "Tiny Tycoons",
-   "developers": [
-    "Shy Gekko"
-   ],
-   "publishers": [
-    "Shy Gekko"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5085520/"
-  },
-  {
-   "appid": 4743950,
-   "name": "Titanhelm",
-   "developers": [
-    "Crashout Games"
-   ],
-   "publishers": [
-    "Crashout Games"
-   ],
-   "tags": [
-    "Strategy",
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4743950/"
-  },
-  {
-   "appid": 5530980,
-   "name": "Torchline",
-   "developers": [
-    "HAGOPA Studio"
-   ],
-   "publishers": [
-    "BUKSAETONG"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5530980/"
-  },
-  {
-   "appid": 4640390,
-   "name": "Voxel Breakers",
-   "developers": [
-    "LedenevTV"
-   ],
-   "publishers": [
-    "LedenevTV"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4640390/"
-  },
-  {
-   "appid": 5385320,
-   "name": "Wolfsbanner: Medieval Kingdom RPG",
-   "developers": [
-    "Soksok Games"
-   ],
-   "publishers": [
-    "Soksok Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 19, 2026",
-   "sort_key": 20261119,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5385320/"
-  },
-  {
-   "appid": 5502930,
-   "name": "A Dog's Dinner",
-   "developers": [
-    "Built by Rebels"
-   ],
-   "publishers": [
-    "Built by Rebels"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5502930/"
-  },
-  {
-   "appid": 4241820,
-   "name": "Arcade Warlord",
-   "developers": [
-    "eVdaimon Games"
-   ],
-   "publishers": [
-    "eVdaimon Games"
-   ],
-   "tags": [
-    "Strategy",
-    "4X"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4241820/"
-  },
-  {
-   "appid": 5450370,
-   "name": "BlastBeacon",
-   "developers": [
-    "Torinado"
-   ],
-   "publishers": [
-    "Torinado"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5450370/"
-  },
-  {
-   "appid": 5170280,
-   "name": "Celebria",
-   "developers": [
-    "Stage Name Games"
-   ],
-   "publishers": [
-    "Stage Name Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5170280/"
-  },
-  {
-   "appid": 5148610,
-   "name": "Drums & Steel",
-   "developers": [
-    "OuterBounds"
-   ],
-   "publishers": [
-    "OuterBounds"
-   ],
-   "tags": [
-    "Strategy",
-    "Wargame",
-    "4X"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5148610/"
-  },
-  {
-   "appid": 4762560,
-   "name": "Etranger In the City of Doom",
-   "developers": [
-    "Kujirabo\u3002"
-   ],
-   "publishers": [
-    "OTAKU Plan"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4762560/"
-  },
-  {
-   "appid": 5385500,
-   "name": "Hero Tower Defense",
-   "developers": [
-    "xrwlink"
-   ],
-   "publishers": [
-    "xrwlink"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5385500/"
-  },
-  {
-   "appid": 5309380,
-   "name": "Hidden Front",
-   "developers": [
-    "PlayGenix"
-   ],
-   "publishers": [
-    "PlayGenix"
-   ],
-   "tags": [
-    "Strategy",
-    "Wargame"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5309380/"
-  },
-  {
-   "appid": 3143130,
-   "name": "Lowlands Conquest",
-   "developers": [
-    "Tematus"
-   ],
-   "publishers": [
-    "Arc51"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/3143130/"
-  },
-  {
-   "appid": 5032890,
-   "name": "Medieval Adventure",
-   "developers": [
-    "Fantasy-Gaming"
-   ],
-   "publishers": [
-    "Fantasy-Gaming"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5032890/"
-  },
-  {
-   "appid": 371640,
-   "name": "Mercyrail: Haven Bound",
-   "developers": [
-    "Built by Rebels"
-   ],
-   "publishers": [
-    "Built by Rebels"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/371640/"
-  },
-  {
-   "appid": 4986050,
-   "name": "Network & Cyber Security Simulator",
-   "developers": [
-    "Network & Cyber Security Simulator"
-   ],
-   "publishers": [
-    "Network & Cyber Security Simulator"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4986050/"
-  },
-  {
-   "appid": 4438110,
-   "name": "Nightmare Conquest",
-   "developers": [
-    "DreamSmith"
-   ],
-   "publishers": [
-    "DreamSmith"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4438110/"
-  },
-  {
-   "appid": 5359810,
-   "name": "Peaceward Chronicles",
-   "developers": [
-    "\u5927\u6f22\u4e4b\u98a8"
-   ],
-   "publishers": [
-    "\u5927\u6f22\u4e4b\u98a8"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5359810/"
-  },
-  {
-   "appid": 5290110,
-   "name": "Project Overboard",
-   "developers": [
-    "Built by Rebels"
-   ],
-   "publishers": [
-    "Built by Rebels"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5290110/"
-  },
-  {
-   "appid": 5518020,
-   "name": "Red Eye Empire",
-   "developers": [
-    "Satchmoe Studios"
-   ],
-   "publishers": [
-    "Satchmoe Studios"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5518020/"
-  },
-  {
-   "appid": 4972050,
-   "name": "Resettle",
-   "developers": [
-    "Lukas Osouch"
-   ],
-   "publishers": [
-    "Lukas Osouch"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4972050/"
-  },
-  {
-   "appid": 4605410,
-   "name": "Sanctuaries",
-   "developers": [
-    "Spooky Games"
-   ],
-   "publishers": [
-    "Spooky Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4605410/"
-  },
-  {
-   "appid": 4834810,
-   "name": "Soldiers at War",
-   "developers": [
-    "Random Games"
-   ],
-   "publishers": [
-    "SNEG"
-   ],
-   "tags": [
-    "Strategy",
-    "Wargame",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4834810/"
-  },
-  {
-   "appid": 5439180,
-   "name": "Stable Champs",
-   "developers": [
-    "JTS Interactive"
-   ],
-   "publishers": [
-    "JTS Interactive"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5439180/"
-  },
-  {
-   "appid": 5435010,
-   "name": "Streaming Tycoon",
-   "developers": [
-    "DMR Games"
-   ],
-   "publishers": [
-    "DMR Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5435010/"
-  },
-  {
-   "appid": 5551910,
-   "name": "Sunny Side Up - Puzzle TBS",
-   "developers": [
-    "\u00c9tienne van Buuren"
-   ],
-   "publishers": [
-    "Arc.fish"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy",
-    "Tabletop"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5551910/"
-  },
-  {
-   "appid": 4362370,
-   "name": "The Debtician",
-   "developers": [
-    "Shroombot"
-   ],
-   "publishers": [
-    "Shroombot"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4362370/"
-  },
-  {
-   "appid": 5193560,
-   "name": "The Idle Witch and Her Tower of BOOOOM!",
-   "developers": [
-    "Night Stroll Studio"
-   ],
-   "publishers": [
-    "Night Stroll Studio"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5193560/"
-  },
-  {
-   "appid": 5423250,
-   "name": "The Turret and the Hare",
-   "developers": [
-    "HardlyLost Games"
-   ],
-   "publishers": [
-    "HardlyLost Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5423250/"
-  },
-  {
-   "appid": 4834790,
-   "name": "Theocracy",
-   "developers": [
-    "Philos Laboratories"
-   ],
-   "publishers": [
-    "SNEG"
-   ],
-   "tags": [
-    "Strategy",
-    "Grand Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4834790/"
-  },
-  {
-   "appid": 4834780,
-   "name": "Warlords IV: Heroes of Etheria",
-   "developers": [
-    "Infinite Interactive"
-   ],
-   "publishers": [
-    "SNEG"
-   ],
-   "tags": [
-    "Strategy",
-    "Wargame",
-    "4X",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4834780/"
-  },
-  {
-   "appid": 4183130,
-   "name": "WE'RE ALL IN!",
-   "developers": [
-    "Blast Furnace Games"
-   ],
-   "publishers": [
-    "Black Lantern Collective"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4183130/"
-  },
-  {
-   "appid": 4685460,
-   "name": "wocheneinkauf",
-   "developers": [
-    "Filmakademie Baden-W\u00fcrttemberg",
-    "Animationsinstitut",
-    "EeeeoooO"
-   ],
-   "publishers": [
-    "Filmakademie Baden-W\u00fcrttemberg",
-    "Animationsinstitut"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/4685460/"
-  },
-  {
-   "appid": 5244700,
-   "name": "Wyrmhold",
-   "developers": [
-    "DHG Game Studio"
-   ],
-   "publishers": [
-    "DHG Game Studio"
-   ],
-   "tags": [
-    "Strategy",
-    "Turn-Based Strategy"
-   ],
-   "date_string": "Nov 20, 2026",
-   "sort_key": 20261120,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5244700/"
-  },
-  {
-   "appid": 4596440,
-   "name": "Dad\u2019s Gonna Be a Travel Influencer.",
-   "developers": [
-    "HataGames"
-   ],
-   "publishers": [
-    "HataGames"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 21, 2026",
-   "sort_key": 20261121,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4596440/"
-  },
-  {
-   "appid": 5544230,
-   "name": "Gorse Roll",
-   "developers": [
-    "Oliver Lenz, Feral Rebel Works"
-   ],
-   "publishers": [
-    "Oliver Lenz, Feral Rebel Works"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 22, 2026",
-   "sort_key": 20261122,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5544230/"
-  },
-  {
-   "appid": 4885580,
-   "name": "Heya! Sumo Manager",
-   "developers": [
-    "Houseman Games"
-   ],
-   "publishers": [
-    "Houseman Games"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 22, 2026",
-   "sort_key": 20261122,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4885580/"
-  },
-  {
-   "appid": 4937320,
-   "name": "KAREI - ENDLESS DEATH MATCH",
-   "developers": [
-    "Phase Co., Ltd."
-   ],
-   "publishers": [
-    "Phase Co., Ltd."
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 22, 2026",
-   "sort_key": 20261122,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/4937320/"
-  },
-  {
-   "appid": 5158540,
-   "name": "Keep The Ammo Flowing",
-   "developers": [
-    "YCF Productions"
-   ],
-   "publishers": [
-    "YCF Productions"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 22, 2026",
-   "sort_key": 20261122,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5158540/"
-  },
   {
    "appid": 5206930,
    "name": "A Drop of Magenta",
@@ -3459,6 +21,23 @@
    "url": "https://store.steampowered.com/app/5206930/"
   },
   {
+   "appid": 3010690,
+   "name": "Abyssal Station",
+   "developers": [
+    "ForgeSparks"
+   ],
+   "publishers": [
+    "ForgeSparks"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 23, 2026",
+   "sort_key": 20261123,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/3010690/"
+  },
+  {
    "appid": 5123580,
    "name": "Alienshire",
    "developers": [
@@ -3474,25 +53,6 @@
    "sort_key": 20261123,
    "has_demo": false,
    "url": "https://store.steampowered.com/app/5123580/"
-  },
-  {
-   "appid": 5507320,
-   "name": "Ancient Moves: Hnefatafl (Viking Chess)",
-   "developers": [
-    " Reckless Software",
-    "EmGooser"
-   ],
-   "publishers": [
-    "Reckless Software"
-   ],
-   "tags": [
-    "Strategy",
-    "Board Game"
-   ],
-   "date_string": "Nov 23, 2026",
-   "sort_key": 20261123,
-   "has_demo": false,
-   "url": "https://store.steampowered.com/app/5507320/"
   },
   {
    "appid": 4702040,
@@ -3613,7 +173,7 @@
    ],
    "date_string": "Nov 23, 2026",
    "sort_key": 20261123,
-   "has_demo": true,
+   "has_demo": false,
    "url": "https://store.steampowered.com/app/4790660/"
   },
   {
@@ -3734,7 +294,7 @@
    ],
    "date_string": "Nov 24, 2026",
    "sort_key": 20261124,
-   "has_demo": true,
+   "has_demo": false,
    "url": "https://store.steampowered.com/app/4412040/"
   },
   {
@@ -3810,23 +370,6 @@
    "url": "https://store.steampowered.com/app/5170520/"
   },
   {
-   "appid": 5475550,
-   "name": "Definitely Safe",
-   "developers": [
-    " GhostMasaki"
-   ],
-   "publishers": [
-    " RFT"
-   ],
-   "tags": [
-    "Strategy"
-   ],
-   "date_string": "Nov 24, 2026",
-   "sort_key": 20261124,
-   "has_demo": true,
-   "url": "https://store.steampowered.com/app/5475550/"
-  },
-  {
    "appid": 5523630,
    "name": "Eleven FC Manager",
    "developers": [
@@ -3861,6 +404,42 @@
    "url": "https://store.steampowered.com/app/3992000/"
   },
   {
+   "appid": 2861730,
+   "name": "Food Devils",
+   "developers": [
+    "Studio Daimon"
+   ],
+   "publishers": [
+    "Studio Daimon"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 24, 2026",
+   "sort_key": 20261124,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/2861730/"
+  },
+  {
+   "appid": 5500260,
+   "name": "GOD OF DEFIANCE",
+   "developers": [
+    "\u4e00\u751f\u6240\u7231"
+   ],
+   "publishers": [
+    "\u4e00\u751f\u6240\u7231"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 24, 2026",
+   "sort_key": 20261124,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5500260/"
+  },
+  {
    "appid": 4879900,
    "name": "Grimsorrow Academy",
    "developers": [
@@ -3878,6 +457,25 @@
    "url": "https://store.steampowered.com/app/4879900/"
   },
   {
+   "appid": 5530490,
+   "name": "HachaMeccha Reversi",
+   "developers": [
+    "C-Lab Games"
+   ],
+   "publishers": [
+    "C-Lab Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Board Game",
+    "Tabletop"
+   ],
+   "date_string": "Nov 24, 2026",
+   "sort_key": 20261124,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5530490/"
+  },
+  {
    "appid": 5349740,
    "name": "Hellwake",
    "developers": [
@@ -3893,6 +491,40 @@
    "sort_key": 20261124,
    "has_demo": false,
    "url": "https://store.steampowered.com/app/5349740/"
+  },
+  {
+   "appid": 5424390,
+   "name": "Hypothesis Sudoku",
+   "developers": [
+    "\u84dd\u661f\u5927\u4e91"
+   ],
+   "publishers": [
+    "\u84dd\u661f\u5927\u4e91"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 24, 2026",
+   "sort_key": 20261124,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5424390/"
+  },
+  {
+   "appid": 4685950,
+   "name": "Incremental Ants",
+   "developers": [
+    "Reed Molbak"
+   ],
+   "publishers": [
+    "TrueColor Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 24, 2026",
+   "sort_key": 20261124,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4685950/"
   },
   {
    "appid": 4526450,
@@ -3982,13 +614,13 @@
    "url": "https://store.steampowered.com/app/5316210/"
   },
   {
-   "appid": 5534910,
-   "name": "Poker Night Live",
+   "appid": 1533990,
+   "name": "Player's Eleven - Football Manager",
    "developers": [
-    "GuinnessStache"
+    "Green Pitch Gaming"
    ],
    "publishers": [
-    "GuinnessStache"
+    "Green Pitch Gaming"
    ],
    "tags": [
     "Strategy"
@@ -3996,7 +628,7 @@
    "date_string": "Nov 24, 2026",
    "sort_key": 20261124,
    "has_demo": false,
-   "url": "https://store.steampowered.com/app/5534910/"
+   "url": "https://store.steampowered.com/app/1533990/"
   },
   {
    "appid": 5046790,
@@ -4030,7 +662,7 @@
    ],
    "date_string": "Nov 24, 2026",
    "sort_key": 20261124,
-   "has_demo": true,
+   "has_demo": false,
    "url": "https://store.steampowered.com/app/5123100/"
   },
   {
@@ -4049,6 +681,42 @@
    "sort_key": 20261124,
    "has_demo": false,
    "url": "https://store.steampowered.com/app/5544950/"
+  },
+  {
+   "appid": 5335560,
+   "name": "Street Value",
+   "developers": [
+    "So-So-Games"
+   ],
+   "publishers": [
+    "So-So-Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 24, 2026",
+   "sort_key": 20261124,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5335560/"
+  },
+  {
+   "appid": 5123930,
+   "name": "TCG Town",
+   "developers": [
+    "Vandius"
+   ],
+   "publishers": [
+    "Vandius"
+   ],
+   "tags": [
+    "Strategy",
+    "Tabletop"
+   ],
+   "date_string": "Nov 24, 2026",
+   "sort_key": 20261124,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5123930/"
   },
   {
    "appid": 5179550,
@@ -4196,6 +864,23 @@
    "url": "https://store.steampowered.com/app/5556940/"
   },
   {
+   "appid": 4934480,
+   "name": "Decrypting Life",
+   "developers": [
+    "Lazarus"
+   ],
+   "publishers": [
+    "Lazarus"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 25, 2026",
+   "sort_key": 20261125,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4934480/"
+  },
+  {
    "appid": 4193300,
    "name": "Fleshborn",
    "developers": [
@@ -4265,6 +950,40 @@
    "url": "https://store.steampowered.com/app/5370260/"
   },
   {
+   "appid": 5159310,
+   "name": "Limited-time Game Bundle Challenge",
+   "developers": [
+    "\u5371\u9014\u65c5\u884c\u56e2TravellersOnHazard"
+   ],
+   "publishers": [
+    "\u5371\u9014\u65c5\u884c\u56e2TravellersOnHazard"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 25, 2026",
+   "sort_key": 20261125,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5159310/"
+  },
+  {
+   "appid": 5319410,
+   "name": "My Staff Are Dead! Paranormal Tycoon",
+   "developers": [
+    "TheCarloBird"
+   ],
+   "publishers": [
+    "TheCarloBird"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 25, 2026",
+   "sort_key": 20261125,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5319410/"
+  },
+  {
    "appid": 5172860,
    "name": "Necro Rising",
    "developers": [
@@ -4280,6 +999,40 @@
    "sort_key": 20261125,
    "has_demo": true,
    "url": "https://store.steampowered.com/app/5172860/"
+  },
+  {
+   "appid": 5195560,
+   "name": "Pocket Dynasty",
+   "developers": [
+    "Voxel Pulse Games"
+   ],
+   "publishers": [
+    "Voxel Pulse Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 25, 2026",
+   "sort_key": 20261125,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5195560/"
+  },
+  {
+   "appid": 5114180,
+   "name": "Prism Factory",
+   "developers": [
+    "Bento Games"
+   ],
+   "publishers": [
+    "Nulpoyo"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 25, 2026",
+   "sort_key": 20261125,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5114180/"
   },
   {
    "appid": 5565800,
@@ -4334,6 +1087,59 @@
    "url": "https://store.steampowered.com/app/5495060/"
   },
   {
+   "appid": 5462060,
+   "name": "SheepTag: Dragons",
+   "developers": [
+    "Slagathor Studios"
+   ],
+   "publishers": [
+    "Slagathor Studios"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 25, 2026",
+   "sort_key": 20261125,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5462060/"
+  },
+  {
+   "appid": 5136620,
+   "name": "SOS :Should I Stay or Should I Hit",
+   "developers": [
+    " AFTERTIME.INC"
+   ],
+   "publishers": [
+    " NBOXGAMES.INC"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 25, 2026",
+   "sort_key": 20261125,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5136620/"
+  },
+  {
+   "appid": 5169130,
+   "name": "Valliberum Memory Challenges",
+   "developers": [
+    "Valliberum"
+   ],
+   "publishers": [
+    "Valliberum"
+   ],
+   "tags": [
+    "Strategy",
+    "Tabletop"
+   ],
+   "date_string": "Nov 25, 2026",
+   "sort_key": 20261125,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5169130/"
+  },
+  {
    "appid": 5057800,
    "name": "When Chests Rain Tons of Loot",
    "developers": [
@@ -4351,6 +1157,3156 @@
    "url": "https://store.steampowered.com/app/5057800/"
   },
   {
+   "appid": 5423300,
+   "name": "\u78a7\u6d77\u9057\u57ce",
+   "developers": [
+    "Ji Zhao"
+   ],
+   "publishers": [
+    "Ji Zhao"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 25, 2026",
+   "sort_key": 20261125,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5423300/"
+  },
+  {
+   "appid": 5567200,
+   "name": "1000 Milliarden Dollar - Kohle und Stahl",
+   "developers": [
+    "justSolved Software GmbH"
+   ],
+   "publishers": [
+    "justSolved Software GmbH"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5567200/"
+  },
+  {
+   "appid": 4316030,
+   "name": "Age of Failon - Birth of the Hero",
+   "developers": [
+    "Xarox Games"
+   ],
+   "publishers": [
+    "Product 4 You"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4316030/"
+  },
+  {
+   "appid": 4424970,
+   "name": "Another Map Simulator",
+   "developers": [
+    "Overdramatic Games"
+   ],
+   "publishers": [
+    "Overdramatic Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Grand Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4424970/"
+  },
+  {
+   "appid": 4877800,
+   "name": "Arcana Rift: Tactics",
+   "developers": [
+    "PixcelzStudios"
+   ],
+   "publishers": [
+    "PixcelzStudios"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy",
+    "Board Game",
+    "Tabletop"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4877800/"
+  },
+  {
+   "appid": 4084400,
+   "name": "Astral Throne II: Age of the Phoenix",
+   "developers": [
+    "Zero Sun Games"
+   ],
+   "publishers": [
+    "Zero Sun Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4084400/"
+  },
+  {
+   "appid": 3991790,
+   "name": "Attack of the Astrals",
+   "developers": [
+    "Hewer's Workshop"
+   ],
+   "publishers": [
+    "Goblinz Publishing",
+    "Gamirror Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/3991790/"
+  },
+  {
+   "appid": 4303120,
+   "name": "Blank Slate",
+   "developers": [
+    "OneHotChicken"
+   ],
+   "publishers": [
+    "OneHotChicken"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4303120/"
+  },
+  {
+   "appid": 5250310,
+   "name": "Build Bigger Heroes",
+   "developers": [
+    "INDIE-SQUID"
+   ],
+   "publishers": [
+    "INDIE-SQUID"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5250310/"
+  },
+  {
+   "appid": 5457380,
+   "name": "Bust 10",
+   "developers": [
+    "gulitastudio"
+   ],
+   "publishers": [
+    "gulitastudio"
+   ],
+   "tags": [
+    "Strategy",
+    "Tabletop"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5457380/"
+  },
+  {
+   "appid": 5467680,
+   "name": "Charmosaic",
+   "developers": [
+    "Flat Cat Games"
+   ],
+   "publishers": [
+    "Flat Cat Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5467680/"
+  },
+  {
+   "appid": 4952080,
+   "name": "Defend The Wall",
+   "developers": [
+    "Madfox Games"
+   ],
+   "publishers": [
+    "Madfox Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Wargame"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4952080/"
+  },
+  {
+   "appid": 5565650,
+   "name": "Depthline",
+   "developers": [
+    "Rustmoth Games"
+   ],
+   "publishers": [
+    "Rustmoth Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5565650/"
+  },
+  {
+   "appid": 3555790,
+   "name": "Dice Tiny Town",
+   "developers": [
+    "Lazini"
+   ],
+   "publishers": [
+    "Lazini"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy",
+    "Board Game"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/3555790/"
+  },
+  {
+   "appid": 4508220,
+   "name": "Face the Puzzle: Masked Journey",
+   "developers": [
+    "Rockbench Studio"
+   ],
+   "publishers": [
+    "Rockbench Studio"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4508220/"
+  },
+  {
+   "appid": 3612300,
+   "name": "Fool's Trigger",
+   "developers": [
+    "PodrezCrew"
+   ],
+   "publishers": [
+    "PodrezCrew"
+   ],
+   "tags": [
+    "Strategy",
+    "Tabletop"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/3612300/"
+  },
+  {
+   "appid": 4179700,
+   "name": "Galactic Arms",
+   "developers": [
+    "Nicholas Hone"
+   ],
+   "publishers": [
+    "Nicholas Hone"
+   ],
+   "tags": [
+    "Strategy",
+    "Wargame",
+    "Turn-Based Strategy",
+    "Board Game"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4179700/"
+  },
+  {
+   "appid": 4308270,
+   "name": "Hunter Road",
+   "developers": [
+    "CrabHead Games"
+   ],
+   "publishers": [
+    "CrabHead Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/4308270/"
+  },
+  {
+   "appid": 5497040,
+   "name": "Idle Demon Slayer",
+   "developers": [
+    "Ashforge Games"
+   ],
+   "publishers": [
+    "Ashforge Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5497040/"
+  },
+  {
+   "appid": 4992770,
+   "name": "Infinite Loop: Incremental",
+   "developers": [
+    "Vegecat Games"
+   ],
+   "publishers": [
+    "Vegecat Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4992770/"
+  },
+  {
+   "appid": 4776590,
+   "name": "Iron Ledger: Deterrence Has A Price",
+   "developers": [
+    "Comfort Sibanda"
+   ],
+   "publishers": [
+    "Comfort Sibanda"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4776590/"
+  },
+  {
+   "appid": 5425060,
+   "name": "Kill Loot Heal Repeat",
+   "developers": [
+    "Rogue Against World"
+   ],
+   "publishers": [
+    "Rogue Against World "
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5425060/"
+  },
+  {
+   "appid": 4562540,
+   "name": "Linlang's Ledger",
+   "developers": [
+    "\u82b1\u82b1"
+   ],
+   "publishers": [
+    "\u7eed\u663c\u5de5\u4f5c\u5ba4"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4562540/"
+  },
+  {
+   "appid": 5514130,
+   "name": "Loop Minesweeper",
+   "developers": [
+    "PRain Games"
+   ],
+   "publishers": [
+    "PRain Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5514130/"
+  },
+  {
+   "appid": 4679490,
+   "name": "Mirrorbane",
+   "developers": [
+    "Dekovir Ltd"
+   ],
+   "publishers": [
+    "Dekovir Ltd"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4679490/"
+  },
+  {
+   "appid": 5044750,
+   "name": "Mole & Ore",
+   "developers": [
+    "Aloya Productions"
+   ],
+   "publishers": [
+    "Aloya Productions"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5044750/"
+  },
+  {
+   "appid": 4793980,
+   "name": "Pest Protocol",
+   "developers": [
+    "Eternal Dev"
+   ],
+   "publishers": [
+    "Eternal Dev"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4793980/"
+  },
+  {
+   "appid": 5046950,
+   "name": "Phantasm Cube",
+   "developers": [
+    "HAEMOSU"
+   ],
+   "publishers": [
+    "HAEMOSU"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5046950/"
+  },
+  {
+   "appid": 5526980,
+   "name": "Planet Chess",
+   "developers": [
+    "The Architect"
+   ],
+   "publishers": [
+    "The Architect"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy",
+    "Board Game",
+    "Tabletop"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5526980/"
+  },
+  {
+   "appid": 5575420,
+   "name": "Put Out The Sun",
+   "developers": [
+    "BchaoStudio"
+   ],
+   "publishers": [
+    "BchaoStudio"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5575420/"
+  },
+  {
+   "appid": 4736720,
+   "name": "RBM Studio's Baetis Campaign",
+   "developers": [
+    "Hexes of War",
+    "C3i"
+   ],
+   "publishers": [
+    "Hexes of War"
+   ],
+   "tags": [
+    "Strategy",
+    "Wargame",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/4736720/"
+  },
+  {
+   "appid": 5409770,
+   "name": "Salem 1692",
+   "developers": [
+    "Ughsmash Games"
+   ],
+   "publishers": [
+    "Ughsmash Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Tabletop"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5409770/"
+  },
+  {
+   "appid": 5497610,
+   "name": "SJM - Ski Jumping Manager",
+   "developers": [
+    "Roszyk Software"
+   ],
+   "publishers": [
+    "Roszyk Software"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5497610/"
+  },
+  {
+   "appid": 4725220,
+   "name": "Slice of Fortune",
+   "developers": [
+    "BitByBitGames"
+   ],
+   "publishers": [
+    "BitByBitGames"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4725220/"
+  },
+  {
+   "appid": 4640550,
+   "name": "Street Food Restaurant Owner",
+   "developers": [
+    "NOSTRA.GAMES"
+   ],
+   "publishers": [
+    "NOSTRA.GAMES "
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4640550/"
+  },
+  {
+   "appid": 5515470,
+   "name": "Tilt Siege",
+   "developers": [
+    "PressF"
+   ],
+   "publishers": [
+    "PressF"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5515470/"
+  },
+  {
+   "appid": 5417370,
+   "name": "Touhou Auto Chess",
+   "developers": [
+    "Wyccc Studio"
+   ],
+   "publishers": [
+    "Wyccc Studio"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5417370/"
+  },
+  {
+   "appid": 5518570,
+   "name": "TrapRush",
+   "developers": [
+    "NAMERIO"
+   ],
+   "publishers": [
+    "NAMERIO"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5518570/"
+  },
+  {
+   "appid": 5134290,
+   "name": "Vox Populi II: 2026-2029",
+   "developers": [
+    "Velsin"
+   ],
+   "publishers": [
+    "Velsin"
+   ],
+   "tags": [
+    "Strategy",
+    "Tabletop"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5134290/"
+  },
+  {
+   "appid": 5000500,
+   "name": "\u5c11\u5973\u4e09\u56fd\u5fd7",
+   "developers": [
+    "\u5c11\u5973\u4e09\u56fd\u5fd7"
+   ],
+   "publishers": [
+    "\u5c11\u5973\u4e09\u56fd\u5fd7"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 26, 2026",
+   "sort_key": 20261126,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5000500/"
+  },
+  {
+   "appid": 4738100,
+   "name": "10 Million Pixels",
+   "developers": [
+    "BATTLE LAB"
+   ],
+   "publishers": [
+    "BATTLE LAB"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4738100/"
+  },
+  {
+   "appid": 5393140,
+   "name": "2D Hates 3D",
+   "developers": [
+    "Hanzly Studio"
+   ],
+   "publishers": [
+    "Hanzly Studio"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5393140/"
+  },
+  {
+   "appid": 3956860,
+   "name": "Battlethorne: Reckoning",
+   "developers": [
+    "Primarch Interactive"
+   ],
+   "publishers": [
+    "Primarch Interactive"
+   ],
+   "tags": [
+    "Strategy",
+    "Wargame"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/3956860/"
+  },
+  {
+   "appid": 5164110,
+   "name": "Bio Inc. Total Defense",
+   "developers": [
+    "DryGin Studios"
+   ],
+   "publishers": [
+    "DryGin Studios"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5164110/"
+  },
+  {
+   "appid": 5552860,
+   "name": "Boardgame Nights",
+   "developers": [
+    "STRAYS"
+   ],
+   "publishers": [
+    "STRAYS"
+   ],
+   "tags": [
+    "Strategy",
+    "Board Game",
+    "Tabletop"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5552860/"
+  },
+  {
+   "appid": 4918080,
+   "name": "Campaign Forge",
+   "developers": [
+    "Daedalus"
+   ],
+   "publishers": [
+    "Daedalus"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4918080/"
+  },
+  {
+   "appid": 4620790,
+   "name": "Cargo Lines",
+   "developers": [
+    "splenbit"
+   ],
+   "publishers": [
+    "splenbit"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4620790/"
+  },
+  {
+   "appid": 5460630,
+   "name": "Crash Protocol: The Wrong Directive",
+   "developers": [
+    "MartyPlay"
+   ],
+   "publishers": [
+    "MartyPlay"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5460630/"
+  },
+  {
+   "appid": 5520280,
+   "name": "Creator Tycoon",
+   "developers": [
+    "MyroomGStudio"
+   ],
+   "publishers": [
+    "MyroomGStudio"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5520280/"
+  },
+  {
+   "appid": 5548370,
+   "name": "CRT TD",
+   "developers": [
+    "Greengage D. Dev"
+   ],
+   "publishers": [
+    "Greengage D. Dev"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5548370/"
+  },
+  {
+   "appid": 5074820,
+   "name": "Dragon Era: Rogue Slots",
+   "developers": [
+    "Playmage"
+   ],
+   "publishers": [
+    "Playmage"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5074820/"
+  },
+  {
+   "appid": 3692020,
+   "name": "Exodus Core",
+   "developers": [
+    "Osis Studio"
+   ],
+   "publishers": [
+    "Osis Studio"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/3692020/"
+  },
+  {
+   "appid": 4993890,
+   "name": "For Our King",
+   "developers": [
+    "ZeKay"
+   ],
+   "publishers": [
+    "ZeKay Studios"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4993890/"
+  },
+  {
+   "appid": 5580820,
+   "name": "Forts of Canada",
+   "developers": [
+    "Forts of Canada"
+   ],
+   "publishers": [
+    "Forts of Canada"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5580820/"
+  },
+  {
+   "appid": 4750350,
+   "name": "Kings of Oros",
+   "developers": [
+    "Signal Fire Games"
+   ],
+   "publishers": [
+    "Signal Fire Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4750350/"
+  },
+  {
+   "appid": 4861430,
+   "name": "LLM Tycoon",
+   "developers": [
+    "Futt Studio"
+   ],
+   "publishers": [
+    "Futt Studio",
+    "https://futtstudio.com"
+   ],
+   "tags": [
+    "Strategy",
+    "Grand Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4861430/"
+  },
+  {
+   "appid": 4997480,
+   "name": "Mapping Creator",
+   "developers": [
+    "MappingCreator"
+   ],
+   "publishers": [
+    "MappingCreator"
+   ],
+   "tags": [
+    "Strategy",
+    "Wargame",
+    "Grand Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4997480/"
+  },
+  {
+   "appid": 4088520,
+   "name": "MeowFactory",
+   "developers": [
+    "Smola Game Studio"
+   ],
+   "publishers": [
+    "Smola Game Studio",
+    "Gamirror Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4088520/"
+  },
+  {
+   "appid": 5487270,
+   "name": "Metal Simulator",
+   "developers": [
+    "Feline Games"
+   ],
+   "publishers": [
+    "Feline Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5487270/"
+  },
+  {
+   "appid": 5409200,
+   "name": "PAYDIRT: Gold Mining Tycoon",
+   "developers": [
+    "fossilstudios"
+   ],
+   "publishers": [
+    "fossilstudios"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5409200/"
+  },
+  {
+   "appid": 5233520,
+   "name": "Restore The Internet",
+   "developers": [
+    "PiqFocus Interactive"
+   ],
+   "publishers": [
+    "PiqFocus Interactive"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5233520/"
+  },
+  {
+   "appid": 4459990,
+   "name": "Screen Survivors",
+   "developers": [
+    "atomco"
+   ],
+   "publishers": [
+    "atomco",
+    "TrueColor Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4459990/"
+  },
+  {
+   "appid": 5536190,
+   "name": "Shellcrushers",
+   "developers": [
+    "SteefLab"
+   ],
+   "publishers": [
+    "SteefLab"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5536190/"
+  },
+  {
+   "appid": 4388880,
+   "name": "Star TD",
+   "developers": [
+    "Viktor Martynovsky"
+   ],
+   "publishers": [
+    "Viktor Martynovsky"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4388880/"
+  },
+  {
+   "appid": 4516210,
+   "name": "Studio Sim",
+   "developers": [
+    "PrattDesign"
+   ],
+   "publishers": [
+    "PrattDesign"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4516210/"
+  },
+  {
+   "appid": 5507430,
+   "name": "Survivors",
+   "developers": [
+    "CompileError"
+   ],
+   "publishers": [
+    "CompileError"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5507430/"
+  },
+  {
+   "appid": 5580500,
+   "name": "The Ashen Crown",
+   "developers": [
+    "hobbica98"
+   ],
+   "publishers": [
+    "hobbica98"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5580500/"
+  },
+  {
+   "appid": 5052960,
+   "name": "The Endless Harvest",
+   "developers": [
+    "R.J. Brontsema"
+   ],
+   "publishers": [
+    "R.J. Brontsema"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5052960/"
+  },
+  {
+   "appid": 4137960,
+   "name": "\u72c2\u730e\u4e16\u754c",
+   "developers": [
+    "librastudio"
+   ],
+   "publishers": [
+    "librastudio"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 27, 2026",
+   "sort_key": 20261127,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4137960/"
+  },
+  {
+   "appid": 4966990,
+   "name": "Arcane Abyss",
+   "developers": [
+    "SSF Works"
+   ],
+   "publishers": [
+    "SSF Works"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 29, 2026",
+   "sort_key": 20261129,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4966990/"
+  },
+  {
+   "appid": 4505410,
+   "name": "Crystal Core",
+   "developers": [
+    "Wonderbounce Games"
+   ],
+   "publishers": [
+    "Wonderbounce Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 29, 2026",
+   "sort_key": 20261129,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4505410/"
+  },
+  {
+   "appid": 5137580,
+   "name": "Esper Overload",
+   "developers": [
+    "\u6ca1\u60f3\u597d\u53eb\u4ec0\u4e48\u5de5\u4f5c\u5ba4"
+   ],
+   "publishers": [
+    "\u6ca1\u60f3\u597d\u53eb\u4ec0\u4e48\u5de5\u4f5c\u5ba4"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 29, 2026",
+   "sort_key": 20261129,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5137580/"
+  },
+  {
+   "appid": 5386090,
+   "name": "HexWorldDefence",
+   "developers": [
+    "PLAYTART"
+   ],
+   "publishers": [
+    "PLAYTART"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 29, 2026",
+   "sort_key": 20261129,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5386090/"
+  },
+  {
+   "appid": 5513330,
+   "name": "Jester`s Anger",
+   "developers": [
+    "nbbangsoft"
+   ],
+   "publishers": [
+    "nbbangsoft"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 29, 2026",
+   "sort_key": 20261129,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5513330/"
+  },
+  {
+   "appid": 4883820,
+   "name": "Kitchen of Gods",
+   "developers": [
+    "LionDev"
+   ],
+   "publishers": [
+    "LionDev"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 29, 2026",
+   "sort_key": 20261129,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4883820/"
+  },
+  {
+   "appid": 5092670,
+   "name": "NULL VECTOR",
+   "developers": [
+    "I9"
+   ],
+   "publishers": [
+    "I9"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 29, 2026",
+   "sort_key": 20261129,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5092670/"
+  },
+  {
+   "appid": 5514700,
+   "name": "PanicOperator",
+   "developers": [
+    "DICO Co., Ltd."
+   ],
+   "publishers": [
+    "DICO Co., Ltd."
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 29, 2026",
+   "sort_key": 20261129,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5514700/"
+  },
+  {
+   "appid": 3446770,
+   "name": "Sakura Arms ~Radiant Duels~ ",
+   "developers": [
+    "BakaFire Party",
+    "The Sakura Scholar"
+   ],
+   "publishers": [
+    "The Sakura Scholar"
+   ],
+   "tags": [
+    "Strategy",
+    "Tabletop"
+   ],
+   "date_string": "Nov 29, 2026",
+   "sort_key": 20261129,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/3446770/"
+  },
+  {
+   "appid": 5119550,
+   "name": "Soul of Slime",
+   "developers": [
+    "XYZ Games"
+   ],
+   "publishers": [
+    "XYZ Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 29, 2026",
+   "sort_key": 20261129,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5119550/"
+  },
+  {
+   "appid": 4735920,
+   "name": "Taiikooz War",
+   "developers": [
+    "Taiikooz Production"
+   ],
+   "publishers": [
+    "Taiikooz Production"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 29, 2026",
+   "sort_key": 20261129,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/4735920/"
+  },
+  {
+   "appid": 5372890,
+   "name": "Amberfall: Village Defense",
+   "developers": [
+    "tinybox games :)"
+   ],
+   "publishers": [
+    "lil kooky"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 30, 2026",
+   "sort_key": 20261130,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5372890/"
+  },
+  {
+   "appid": 5381720,
+   "name": "Artillery Deluxe",
+   "developers": [
+    "Chima3ra"
+   ],
+   "publishers": [
+    "Consenescres"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 30, 2026",
+   "sort_key": 20261130,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5381720/"
+  },
+  {
+   "appid": 5047340,
+   "name": "Calcio 98",
+   "developers": [
+    "Vertigo srl"
+   ],
+   "publishers": [
+    "Vertigo srl"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 30, 2026",
+   "sort_key": 20261130,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5047340/"
+  },
+  {
+   "appid": 4869280,
+   "name": "Defender of Darkness",
+   "developers": [
+    "KwaKwaGames"
+   ],
+   "publishers": [
+    "KwaKwaGames"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 30, 2026",
+   "sort_key": 20261130,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4869280/"
+  },
+  {
+   "appid": 4568320,
+   "name": "Flesh Grinding",
+   "developers": [
+    "DeVil House"
+   ],
+   "publishers": [
+    "Molter Games",
+    "SpaceJazz"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 30, 2026",
+   "sort_key": 20261130,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4568320/"
+  },
+  {
+   "appid": 5267090,
+   "name": "Idle Raiders: Second Run",
+   "developers": [
+    "Snob Entertainment"
+   ],
+   "publishers": [
+    "Snob Entertainment"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 30, 2026",
+   "sort_key": 20261130,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5267090/"
+  },
+  {
+   "appid": 5578700,
+   "name": "Nobody Watching",
+   "developers": [
+    "Ticro Goto"
+   ],
+   "publishers": [
+    "KOKOS & ZITRONE"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 30, 2026",
+   "sort_key": 20261130,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5578700/"
+  },
+  {
+   "appid": 5504070,
+   "name": "Sanga no Jin",
+   "developers": [
+    "h_kgame"
+   ],
+   "publishers": [
+    "h_kgame"
+   ],
+   "tags": [
+    "Strategy",
+    "Wargame"
+   ],
+   "date_string": "Nov 30, 2026",
+   "sort_key": 20261130,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5504070/"
+  },
+  {
+   "appid": 5410650,
+   "name": "Westward: Golden Cicada",
+   "developers": [
+    "Neo Gor"
+   ],
+   "publishers": [
+    "Neo Gor"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 30, 2026",
+   "sort_key": 20261130,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5410650/"
+  },
+  {
+   "appid": 5229500,
+   "name": "Words In Place",
+   "developers": [
+    "lil kooky"
+   ],
+   "publishers": [
+    "lil kooky"
+   ],
+   "tags": [
+    "Strategy",
+    "Board Game"
+   ],
+   "date_string": "Nov 30, 2026",
+   "sort_key": 20261130,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5229500/"
+  },
+  {
+   "appid": 5251800,
+   "name": "Z-Defender",
+   "developers": [
+    "Teu Studio"
+   ],
+   "publishers": [
+    "Digital Wonders Inc"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 30, 2026",
+   "sort_key": 20261130,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5251800/"
+  },
+  {
+   "appid": 4838060,
+   "name": "ZodiacLottery",
+   "developers": [
+    "NextBuff"
+   ],
+   "publishers": [
+    "NextBuff"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "Nov 30, 2026",
+   "sort_key": 20261130,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4838060/"
+  },
+  {
+   "appid": 5378740,
+   "name": "\u79d1\u4f0a\u7684\u9003\u4ea1",
+   "developers": [
+    "11\u8584\u8377"
+   ],
+   "publishers": [
+    "11\u8584\u8377"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "Nov 30, 2026",
+   "sort_key": 20261130,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5378740/"
+  },
+  {
+   "appid": 5585360,
+   "name": "200 OK",
+   "developers": [
+    "SoenderGames",
+    "Caveman Games"
+   ],
+   "publishers": [
+    "SoenderGames"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5585360/"
+  },
+  {
+   "appid": 5311780,
+   "name": "ABLATION",
+   "developers": [
+    "zyloxdev"
+   ],
+   "publishers": [
+    "ZYLOXDEV PUBLISHING SOFTWORKS INTERNATIONAL HOLDINGS"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5311780/"
+  },
+  {
+   "appid": 4942010,
+   "name": "Astrolobe OS",
+   "developers": [
+    "Astrolobe LLC"
+   ],
+   "publishers": [
+    "Astrolobe LLC"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/4942010/"
+  },
+  {
+   "appid": 5165580,
+   "name": "Automotive Tycoon",
+   "developers": [
+    "lekCurts Studio"
+   ],
+   "publishers": [
+    "lekCurts Studio"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5165580/"
+  },
+  {
+   "appid": 5555020,
+   "name": "Backgammon",
+   "developers": [
+    "Blackscale Studios"
+   ],
+   "publishers": [
+    "Blackscale Studios"
+   ],
+   "tags": [
+    "Strategy",
+    "Board Game",
+    "Tabletop"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5555020/"
+  },
+  {
+   "appid": 3541140,
+   "name": "BattleSail",
+   "developers": [
+    "rendeo"
+   ],
+   "publishers": [
+    "rendeo"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/3541140/"
+  },
+  {
+   "appid": 4465680,
+   "name": "Bauble",
+   "developers": [
+    "Good Animal"
+   ],
+   "publishers": [
+    "Good Animal"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4465680/"
+  },
+  {
+   "appid": 5242610,
+   "name": "Blind Commander",
+   "developers": [
+    "Danta Games"
+   ],
+   "publishers": [
+    "Danta Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Wargame",
+    "Turn-Based Strategy",
+    "Board Game",
+    "Tabletop"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5242610/"
+  },
+  {
+   "appid": 3026390,
+   "name": "Bomb And Conquer",
+   "developers": [
+    "For The Fun Game Studio"
+   ],
+   "publishers": [
+    "For The Fun Game Studio"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/3026390/"
+  },
+  {
+   "appid": 4287140,
+   "name": "Bunker Hill",
+   "developers": [
+    "Steel Potato Games LLC"
+   ],
+   "publishers": [
+    "Steel Potato Games LLC"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4287140/"
+  },
+  {
+   "appid": 3494460,
+   "name": "Card: Heroes and Dispute",
+   "developers": [
+    "Else_If\u5de5\u4f5c\u5ba4\uff0c\u4e8c\u4e09\u5de5\u4f5c\u5ba4"
+   ],
+   "publishers": [
+    "Else_If\u5de5\u4f5c\u5ba4\uff0c\u4e8c\u4e09\u5de5\u4f5c\u5ba4"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy",
+    "Tabletop"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/3494460/"
+  },
+  {
+   "appid": 5163180,
+   "name": "Cee One Vee",
+   "developers": [
+    "BANANACODE LTD"
+   ],
+   "publishers": [
+    "BANANACODE LTD"
+   ],
+   "tags": [
+    "Strategy",
+    "4X",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5163180/"
+  },
+  {
+   "appid": 4949800,
+   "name": "Click the Faithless",
+   "developers": [
+    "Capidev"
+   ],
+   "publishers": [
+    "Mistpath Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4949800/"
+  },
+  {
+   "appid": 4841700,
+   "name": "Concert of Power",
+   "developers": [
+    "Piedmont Games"
+   ],
+   "publishers": [
+    "Piedmont Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Wargame",
+    "Grand Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/4841700/"
+  },
+  {
+   "appid": 4795360,
+   "name": "Conglomerate",
+   "developers": [
+    "Wirephant"
+   ],
+   "publishers": [
+    "Wirephant"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/4795360/"
+  },
+  {
+   "appid": 5439380,
+   "name": "Crate Escape: Program & Deliver",
+   "developers": [
+    "Portality AB"
+   ],
+   "publishers": [
+    "Toleap Consulting AB"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy",
+    "Board Game",
+    "Tabletop"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5439380/"
+  },
+  {
+   "appid": 859020,
+   "name": "Crop Dead",
+   "developers": [
+    "Lion's Mane Development"
+   ],
+   "publishers": [
+    "Gentry Inc"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/859020/"
+  },
+  {
+   "appid": 4666440,
+   "name": "Crounds",
+   "developers": [
+    "ZeroEight Studios"
+   ],
+   "publishers": [
+    "ZeroEight Studios"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy",
+    "Tabletop"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/4666440/"
+  },
+  {
+   "appid": 4748830,
+   "name": "D.A.M.N!",
+   "developers": [
+    "The DAMN Board Games"
+   ],
+   "publishers": [
+    "The DAMN Board Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy",
+    "Board Game",
+    "Tabletop"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4748830/"
+  },
+  {
+   "appid": 5368980,
+   "name": "Dead Harvest",
+   "developers": [
+    "Rexignis"
+   ],
+   "publishers": [
+    "Rexignis"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5368980/"
+  },
+  {
+   "appid": 3059730,
+   "name": "Decksplorers: Into the Shell",
+   "developers": [
+    "Shellpad Interactive"
+   ],
+   "publishers": [
+    "Shellpad Interactive"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/3059730/"
+  },
+  {
+   "appid": 4859100,
+   "name": "Dice of Soul\uff1a\u5239\u90a3\u306e\u88c1\u5b9a",
+   "developers": [
+    "TES Lab."
+   ],
+   "publishers": [
+    "TES Lab."
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4859100/"
+  },
+  {
+   "appid": 4655010,
+   "name": "Digi Dice",
+   "developers": [
+    "Euphrates Games"
+   ],
+   "publishers": [
+    "Euphrates Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy",
+    "Board Game"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4655010/"
+  },
+  {
+   "appid": 4924430,
+   "name": "Doomsday Anchor",
+   "developers": [
+    "\u4e0d\u4f1a\u53d6\u540d"
+   ],
+   "publishers": [
+    "\u4e0d\u4f1a\u53d6\u540d"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4924430/"
+  },
+  {
+   "appid": 5040900,
+   "name": "Dungeon Overtime",
+   "developers": [
+    "Orange Slug Studios"
+   ],
+   "publishers": [
+    "Orange Slug Studios"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5040900/"
+  },
+  {
+   "appid": 5599800,
+   "name": "Earth Unbound",
+   "developers": [
+    "Eternal Play Office"
+   ],
+   "publishers": [
+    "Eternal Play Office"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy",
+    "Board Game"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5599800/"
+  },
+  {
+   "appid": 4721060,
+   "name": "Elite Engineering",
+   "developers": [
+    "Synthetic Studios"
+   ],
+   "publishers": [
+    "Synthetic Studios"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/4721060/"
+  },
+  {
+   "appid": 5535880,
+   "name": "Elysian Realms",
+   "developers": [
+    "Promethean Ventures"
+   ],
+   "publishers": [
+    "Promethean Ventures"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5535880/"
+  },
+  {
+   "appid": 4881420,
+   "name": "En Garde Gambit",
+   "developers": [
+    "critwise"
+   ],
+   "publishers": [
+    "critwise"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4881420/"
+  },
+  {
+   "appid": 3686720,
+   "name": "Find Alien",
+   "developers": [
+    "Newmatic Co., Ltd."
+   ],
+   "publishers": [
+    "Newmatic Co., Ltd."
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/3686720/"
+  },
+  {
+   "appid": 4922890,
+   "name": "Flag Conquest",
+   "developers": [
+    "Karamilabs"
+   ],
+   "publishers": [
+    "Karamilabs"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4922890/"
+  },
+  {
+   "appid": 4929100,
+   "name": "Flight Fights",
+   "developers": [
+    "Octorian Studios"
+   ],
+   "publishers": [
+    "Octorian Studios"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/4929100/"
+  },
+  {
+   "appid": 3600000,
+   "name": "Football Champions",
+   "developers": [
+    "AmericasGameplay Team"
+   ],
+   "publishers": [
+    "AmericasGameplay Team"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/3600000/"
+  },
+  {
+   "appid": 4813480,
+   "name": "Gluttony Club",
+   "developers": [
+    "Five Rooms"
+   ],
+   "publishers": [
+    "Five Rooms"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/4813480/"
+  },
+  {
+   "appid": 5121350,
+   "name": "Gunline",
+   "developers": [
+    "Loaded Dice Studio"
+   ],
+   "publishers": [
+    "Loaded Dice Studio"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5121350/"
+  },
+  {
+   "appid": 5273200,
+   "name": "Harem of Lies",
+   "developers": [
+    "Creamhouse"
+   ],
+   "publishers": [
+    "Creamhouse"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5273200/"
+  },
+  {
+   "appid": 5515070,
+   "name": "Heroes of the Void",
+   "developers": [
+    "PAYMASTER TECHNOLOGIES ELEKTRONIK PAZARLAMA DIS TICARET LIMITED SIRKETI"
+   ],
+   "publishers": [
+    "PAYMASTER TECHNOLOGIES ELEKTRONIK PAZARLAMA DIS TICARET LIMITED SIRKETI"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5515070/"
+  },
+  {
+   "appid": 4727330,
+   "name": "HEXHOLD: SIX FORMATIONS",
+   "developers": [
+    "Meowridian Studio"
+   ],
+   "publishers": [
+    "Meowridian Studio"
+   ],
+   "tags": [
+    "Strategy",
+    "Board Game"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4727330/"
+  },
+  {
+   "appid": 5329460,
+   "name": "Hill Sphere",
+   "developers": [
+    "CyclicCipher"
+   ],
+   "publishers": [
+    "CyclicCipher"
+   ],
+   "tags": [
+    "Strategy",
+    "Wargame",
+    "Grand Strategy",
+    "4X"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5329460/"
+  },
+  {
+   "appid": 4341570,
+   "name": "Hold My Cargo",
+   "developers": [
+    "Favera Studio"
+   ],
+   "publishers": [
+    "Favera Studio"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4341570/"
+  },
+  {
+   "appid": 5385570,
+   "name": "Idle Pirates",
+   "developers": [
+    "Nosgalor Games"
+   ],
+   "publishers": [
+    "Nosgalor Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5385570/"
+  },
+  {
+   "appid": 5286760,
+   "name": "Imp Pact",
+   "developers": [
+    "Failed Game Dev"
+   ],
+   "publishers": [
+    "Failed Game Dev"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5286760/"
+  },
+  {
+   "appid": 4728510,
+   "name": "JMT -DUeL-",
+   "developers": [
+    "Soo.k"
+   ],
+   "publishers": [
+    "Soo.k"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy",
+    "Board Game",
+    "Tabletop"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4728510/"
+  },
+  {
+   "appid": 5195190,
+   "name": "Lairs & Lordships",
+   "developers": [
+    "GAG Games"
+   ],
+   "publishers": [
+    "GAG Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5195190/"
+  },
+  {
+   "appid": 4751620,
+   "name": "Legend Dary",
+   "developers": [
+    "Studio NAP"
+   ],
+   "publishers": [
+    "Studio NAP"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/4751620/"
+  },
+  {
+   "appid": 5501230,
+   "name": "Merchants Of The Silk Road",
+   "developers": [
+    "Caravan Lamp Studio"
+   ],
+   "publishers": [
+    "Draeven Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5501230/"
+  },
+  {
+   "appid": 1753150,
+   "name": "MoltKeeper",
+   "developers": [
+    "ReferenceNull LLC"
+   ],
+   "publishers": [
+    "ReferenceNull LLC"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/1753150/"
+  },
+  {
+   "appid": 5604240,
+   "name": "Necro Helix",
+   "developers": [
+    "HachiHana Games"
+   ],
+   "publishers": [
+    "HachiHana Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5604240/"
+  },
+  {
+   "appid": 4514420,
+   "name": "NODE: PROTOCOL",
+   "developers": [
+    "Device"
+   ],
+   "publishers": [
+    "Calima Systems"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4514420/"
+  },
+  {
+   "appid": 4257680,
+   "name": "Odds At Oddity",
+   "developers": [
+    "teethree"
+   ],
+   "publishers": [
+    "teethree"
+   ],
+   "tags": [
+    "Strategy",
+    "Tabletop"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4257680/"
+  },
+  {
+   "appid": 5166350,
+   "name": "One Million Skeletons",
+   "developers": [
+    "Pixel Flood Studios"
+   ],
+   "publishers": [
+    "Don't Open The Box!"
+   ],
+   "tags": [
+    "Strategy",
+    "Wargame"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5166350/"
+  },
+  {
+   "appid": 4751740,
+   "name": "One More Chop",
+   "developers": [
+    "Jubar Studio"
+   ],
+   "publishers": [
+    "Jubar Studio"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/4751740/"
+  },
+  {
+   "appid": 5386730,
+   "name": "Opolution",
+   "developers": [
+    "Opownage Studios"
+   ],
+   "publishers": [
+    "Opownage Studios"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5386730/"
+  },
+  {
+   "appid": 5451830,
+   "name": "Ordanum",
+   "developers": [
+    "Zera"
+   ],
+   "publishers": [
+    "Zera"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5451830/"
+  },
+  {
+   "appid": 5443950,
+   "name": "Ore Express",
+   "developers": [
+    "Vj Tenacious"
+   ],
+   "publishers": [
+    "Doble Punch Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5443950/"
+  },
+  {
+   "appid": 5058560,
+   "name": "Pixel Ping Pong",
+   "developers": [
+    "Butterstick Games"
+   ],
+   "publishers": [
+    "Butterstick Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5058560/"
+  },
+  {
+   "appid": 4281870,
+   "name": "Pizzeria: The Pizza Restaurant Sim",
+   "developers": [
+    "Nephux Games"
+   ],
+   "publishers": [
+    "Nephux Games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4281870/"
+  },
+  {
+   "appid": 5522420,
+   "name": "Plunder \u2014 Coffers & Cutlasses",
+   "developers": [
+    "DaveIsBest"
+   ],
+   "publishers": [
+    "DaveIsBest"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5522420/"
+  },
+  {
+   "appid": 5372250,
+   "name": "Poppets & Plunder",
+   "developers": [
+    " Vaporware Software"
+   ],
+   "publishers": [
+    " Vaporware Software"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5372250/"
+  },
+  {
+   "appid": 4856490,
+   "name": "Proper Football Boss",
+   "developers": [
+    "Bootroom Games Ltd"
+   ],
+   "publishers": [
+    "Bootroom Games Ltd"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4856490/"
+  },
+  {
+   "appid": 4941170,
+   "name": "Raise, Rise & Die",
+   "developers": [
+    "Grimvault games"
+   ],
+   "publishers": [
+    "Grimvault games"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4941170/"
+  },
+  {
+   "appid": 5559390,
+   "name": "Reliquary",
+   "developers": [
+    "SHG"
+   ],
+   "publishers": [
+    "SHG"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5559390/"
+  },
+  {
+   "appid": 5558190,
+   "name": "Riot Control: Europe",
+   "developers": [
+    "GBT Digital Products"
+   ],
+   "publishers": [
+    "GBT Digital Products"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5558190/"
+  },
+  {
+   "appid": 4729280,
+   "name": "Rogue Reels",
+   "developers": [
+    "Boril Todorov"
+   ],
+   "publishers": [
+    "Boril Todorov"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4729280/"
+  },
+  {
+   "appid": 2089870,
+   "name": "RouteDom",
+   "developers": [
+    "Andrea Galet",
+    "AdamantiumFist",
+    "Marco Bianchi"
+   ],
+   "publishers": [
+    "JAM Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Tabletop"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/2089870/"
+  },
+  {
+   "appid": 5215890,
+   "name": "Run Man: Wash the Dish",
+   "developers": [
+    "SunDay"
+   ],
+   "publishers": [
+    "SunDay"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5215890/"
+  },
+  {
+   "appid": 5168940,
+   "name": "Seven Nights of the Black Tide",
+   "developers": [
+    "YuanMu"
+   ],
+   "publishers": [
+    "YuanMu"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5168940/"
+  },
+  {
+   "appid": 4538520,
+   "name": "Shape Sift",
+   "developers": [
+    "Emile Esterhuizen"
+   ],
+   "publishers": [
+    "Emile Esterhuizen"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4538520/"
+  },
+  {
+   "appid": 5427620,
+   "name": "SKYGUARD: Last Light",
+   "developers": [
+    "tntsg"
+   ],
+   "publishers": [
+    "tntsg"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5427620/"
+  },
+  {
+   "appid": 5087710,
+   "name": "Starhold: Last Light",
+   "developers": [
+    "One Cell Studio"
+   ],
+   "publishers": [
+    "One Cell Studio"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5087710/"
+  },
+  {
+   "appid": 4820840,
+   "name": "SudoPop",
+   "developers": [
+    "ChickenExe"
+   ],
+   "publishers": [
+    "ChickenExe"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/4820840/"
+  },
+  {
+   "appid": 5029830,
+   "name": "Survival Fund Manager",
+   "developers": [
+    "MrMetheus"
+   ],
+   "publishers": [
+    "MrMetheus"
+   ],
+   "tags": [
+    "Strategy",
+    "Board Game"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5029830/"
+  },
+  {
+   "appid": 3931490,
+   "name": "Tales of Tonbrook",
+   "developers": [
+    "Sapient Games LLC"
+   ],
+   "publishers": [
+    "Sapient Games LLC"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/3931490/"
+  },
+  {
+   "appid": 4294030,
+   "name": "Tavernia",
+   "developers": [
+    "Hradba"
+   ],
+   "publishers": [
+    "Hradba"
+   ],
+   "tags": [
+    "Strategy",
+    "Board Game"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/4294030/"
+  },
+  {
+   "appid": 5096490,
+   "name": "Tether and Talon",
+   "developers": [
+    "Studio Lilac"
+   ],
+   "publishers": [
+    "Studio Lilac"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5096490/"
+  },
+  {
+   "appid": 5029190,
+   "name": "The Clues",
+   "developers": [
+    "Shawn Liu"
+   ],
+   "publishers": [
+    " Shawn Liu"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5029190/"
+  },
+  {
+   "appid": 5298270,
+   "name": "The Crash",
+   "developers": [
+    "Xavier Green"
+   ],
+   "publishers": [
+    "Xavier Green"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5298270/"
+  },
+  {
+   "appid": 5150160,
+   "name": "The Sixth Die",
+   "developers": [
+    "crouchingcatstudio"
+   ],
+   "publishers": [
+    "crouchingcatstudio"
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5150160/"
+  },
+  {
+   "appid": 5584920,
+   "name": "TILELIA",
+   "developers": [
+    "parutel"
+   ],
+   "publishers": [
+    "parutel"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5584920/"
+  },
+  {
+   "appid": 5188820,
+   "name": "TOP CUT: Locals to Worlds",
+   "developers": [
+    "Jackrockstar"
+   ],
+   "publishers": [
+    "Jackrockstar"
+   ],
+   "tags": [
+    "Strategy",
+    "Tabletop"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5188820/"
+  },
+  {
+   "appid": 5491360,
+   "name": "Toy Breakers",
+   "developers": [
+    "Coder Republic"
+   ],
+   "publishers": [
+    "Simple Source ERP"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5491360/"
+  },
+  {
+   "appid": 5351940,
+   "name": "Triads",
+   "developers": [
+    "Powercell Games"
+   ],
+   "publishers": [
+    "Powercell Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Wargame",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5351940/"
+  },
+  {
+   "appid": 5459210,
+   "name": "True Curling",
+   "developers": [
+    "CurlingWorks, Inc."
+   ],
+   "publishers": [
+    "CurlingWorks, Inc."
+   ],
+   "tags": [
+    "Strategy",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5459210/"
+  },
+  {
+   "appid": 1622500,
+   "name": "Turf Wars: Slumika",
+   "developers": [
+    "AirConditioned Games"
+   ],
+   "publishers": [
+    "AirConditioned Games"
+   ],
+   "tags": [
+    "Strategy",
+    "Strategy",
+    "Wargame"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/1622500/"
+  },
+  {
+   "appid": 5212740,
+   "name": "Ultimate RPS Championship",
+   "developers": [
+    "CLQ Gaming"
+   ],
+   "publishers": [
+    "CLQ Gaming"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5212740/"
+  },
+  {
+   "appid": 5521340,
+   "name": "Vampire Must Die: Chain Divine",
+   "developers": [
+    "\u30d2\u30ce\u30ac\u30bf\u30ea"
+   ],
+   "publishers": [
+    "\u30d2\u30ce\u30ac\u30bf\u30ea"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5521340/"
+  },
+  {
    "appid": 5536060,
    "name": "War Tiles: Napoleons Invasion of Russia",
    "developers": [
@@ -4366,10 +4322,82 @@
     "Grand Strategy",
     "Turn-Based Strategy"
    ],
-   "date_string": "Coming soon",
-   "sort_key": 99989898,
+   "date_string": "November 2026",
+   "sort_key": 20261198,
    "has_demo": false,
    "url": "https://store.steampowered.com/app/5536060/"
+  },
+  {
+   "appid": 4923490,
+   "name": "Warden Campaigns",
+   "developers": [
+    "Warden Campaigns"
+   ],
+   "publishers": [
+    "Warden Campaigns"
+   ],
+   "tags": [
+    "Strategy",
+    "Tabletop"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/4923490/"
+  },
+  {
+   "appid": 5540700,
+   "name": "Xianxia Battle Arena",
+   "developers": [
+    "Azure Dragon Labs"
+   ],
+   "publishers": [
+    "Azure Dragon Labs"
+   ],
+   "tags": [
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/5540700/"
+  },
+  {
+   "appid": 3690730,
+   "name": "\u91ce\u68cb",
+   "developers": [
+    "\u5de6\u7070"
+   ],
+   "publishers": [
+    "\u5de6\u7070"
+   ],
+   "tags": [
+    "Strategy",
+    "Wargame",
+    "Turn-Based Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": false,
+   "url": "https://store.steampowered.com/app/3690730/"
+  },
+  {
+   "appid": 5489160,
+   "name": "\u9b54\u5854-\u7ec7\u68a6",
+   "developers": [
+    "Star_Li"
+   ],
+   "publishers": [
+    "Star_Li"
+   ],
+   "tags": [
+    "Strategy",
+    "Strategy"
+   ],
+   "date_string": "November 2026",
+   "sort_key": 20261198,
+   "has_demo": true,
+   "url": "https://store.steampowered.com/app/5489160/"
   }
  ]
 }
